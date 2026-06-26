@@ -1,0 +1,12 @@
+let firstName="Bindu";
+let companyName="Zucitech software solutions";
+let mobileNumber=12768899;
+let isAutomation=true;  
+console.log(firstName);
+console.log(typeof firstName);
+console.log(companyName);
+console.log(typeof companyName);
+console.log(mobileNumber);
+console.log(typeof mobileNumber);
+console.log(isAutomation);
+console.log(typeof isAutomation);
